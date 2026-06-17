@@ -1,0 +1,54 @@
+
+.sweet-container {
+    max-width: 900px;
+    margin: auto;
+    font-family: Arial, sans-serif;
+}
+.sweet-header {
+    text-align: center;
+    background: #0b5d1e;
+    color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+.sweet-nav {
+    margin-top: 10px;
+}
+.nav-btn {
+    background: white;
+    color: #0b5d1e;
+    border: 2px solid #0b5d1e;
+    padding: 8px 16px;
+    border-radius: 8px;
+    margin: 5px;
+    cursor: pointer;
+}
+.league {
+    margin-top: 20px;
+}
+.match-card {
+    background: #f3f3f3;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+.match-time {
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+.teams {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+.stats {
+    display: flex;
+    justify-content: space-between;
+}
+.stat {
+    background: #0b5d1e;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    width: 30%;
+    text-align: center;
+}
